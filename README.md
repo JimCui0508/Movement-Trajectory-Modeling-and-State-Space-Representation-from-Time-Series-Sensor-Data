@@ -1,0 +1,2 @@
+# Movement-Trajectory-Modeling-and-State-Space-Representation-from-Time-Series-Sensor-Data
+In remote healthcare monitoring, time series representation learning reveals critical patient behavior patterns from high-frequency data. This study analyzes home activity data from individuals living with dementia by proposing a two-stage, self-supervised learning approach tailored to uncover low-rank structures. 
